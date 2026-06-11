@@ -1,0 +1,18 @@
+# Local environment and backups
+.claude/
+phpStudy/
+phpstudy_pro/
+backup_*/
+*.rar
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+
+# Z-BlogPHP local runtime/config
+company/zb_users/c_option.php
+company/zb_users/cache/*
+!company/zb_users/cache/index.html
+company/zb_users/logs/*
+!company/zb_users/logs/index.html
